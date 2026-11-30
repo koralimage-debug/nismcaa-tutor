@@ -130,8 +130,8 @@ class BrandingTests(unittest.TestCase):
         self.assertIn("https://nismcaa-payments.onrender.com", live)
         self.assertIn("https://nismcaa-payments.onrender.com", cert)
         self.assertIn("https://nismcaa-payments.onrender.com", conf)
-        self.assertIn("live.js?v=15", index)
-        self.assertIn("Learn with certified tutors", index)
+        self.assertIn("live.js?v=16", index)
+        self.assertIn("Learn with NISMCAA tutors", index)
 
 
 if __name__ == "__main__":

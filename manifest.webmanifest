@@ -1,7 +1,7 @@
 {
   "name": "Nismtutor",
   "short_name": "Nismtutor",
-  "description": "Learn with certified tutors",
+  "description": "Learn with NISMCAA tutors",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
